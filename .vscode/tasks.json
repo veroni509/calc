@@ -1,0 +1,11 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Запуск calc.py",
+            "type": "shell",
+            "command": "python calc.py",
+            "problemMatcher": []
+        }
+    ]
+}
